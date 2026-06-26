@@ -30,8 +30,8 @@ export function ProductCard({
         <CardAction>
           <Badge variant="secondary">{category.name}</Badge>
         </CardAction>
-        <CardTitle>{title}</CardTitle>
-        <CardDescription className="line-clamp-2">
+        <CardTitle className="line-clamp-1">{title}</CardTitle>
+        <CardDescription className="line-clamp-1">
          {description}
         </CardDescription>
       </CardHeader>
